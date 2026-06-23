@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simple kanban board</title>
+    <!--LINK CSS-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Simple Kanban Board</h1>
+        <div class="board">
+            <!--LIST 1-->
+            <div id="list1" class="list">
+                <h2>To Do</h2>
+                <div id="card1" class="card" draggable="true"> Wash dishes</div>
+                <div id="card2" class="card" draggable="true"> Buy groceries</div>
+            </div>
+            <!--LIST 2-->
+            <div id="list2" class="list">
+                <h2>In Progress</h2>
+                <div id="card3" class="card" draggable="true"> Learn to code</div>
+            </div>
+            <!--LIST 3-->
+            <div id="list3" class="list">
+                <h2>Done</h2>
+                <div class="card" id="card4" draggable="true"> Learn to code</div>
+            </div>
+        </div>            
+    </div>
+
+    <!--JAVASCRIPT-->
+    <script src="script.js"></script>
+</body>
+</html>
